@@ -13,4 +13,29 @@
 ---------------------------------------------
 **Additional Topic to learn**
 - Router (React by default don't have router).
-- State Management.
+- State Management (Redux, Redux Toolkit, Context API)
+-------------------------------------------
+**Getting Started with  creating React app using Vite**
+
+- Run the following command inside your terminal
+
+      npm create vite@latest
+-  Next give your project name **(No CAPS)**
+  
+- Then select a framework as - **React**
+
+- Then select a variant as - **JavaScript (for starters)** / **TypeScript (for amateur)**
+
+- Then in Which linter to use ? - select **ESLint**
+
+- Then will ask whether to add Vite Devtools **(Extra Debugging tool for the build process )** select - **No**
+
+- Select **Yes** for install with npm and start now.
+
+Your React app will be succesfully ready !!!
+
+-------------------------------------------
+
+**Understanding files and folder structure**
+
+- Inside your folder which you just created by following the previous steps, you'll notice that there is a file named **package.json** which is an **Centralised index of your Application**
