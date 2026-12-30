@@ -1,4 +1,4 @@
-# React Roadmap
+# React Notes
 
 **What is React and why to learn it ??**
 - React is an library of JavaScript.
@@ -45,4 +45,63 @@ Your React app will be succesfully ready !!!
 
 **Understanding files and folder structure**
 
-- Inside your folder which you just created by following the previous steps, you'll notice that there is a file named **package.json** which is an **Centralised index of your Application**
+1. ```node_modules/``` - All installed packages (React, Vite, ESLint etc.). Don't edit or commit it; npm install recreates it.
+
+2. ```public/``` - Static files served as they are, such as the favicon and icons.
+
+3. ```src/``` - (where you write your code)
+   - ```main.jsx``` : entry point that renders App into the page.
+   
+   - ```App.jsx``` : your main component.
+   
+   - ```App.css ```: styles for App.
+   
+   - ```index.css``` : global styles.
+   
+   - ```assets/``` : images and other files you import into components.
+   
+4. **Root files**
+    - ```.gitignore``` : files Git should skip.
+
+    - ```eslint.config.js```: linting rules.
+
+    - ```index.html```: the single HTML page React loads into.
+
+    - ```package.json```: project details, scripts and dependencies.
+
+    - ```package-lock.json```: exact installed package versions.
+    
+    - ```README.md```: project notes.
+
+    - ```vite.config.js```: Vite settings.
+
+-------------------------------------------
+**How does React renders HTML ??**
+- React renders HTML to the web page 
+   
+   - via a container 
+   
+      and 
+
+    - via a function called ```createRoot()```.
+
+- React uses a container to render HTML in a web page.
+
+- Typically, this container is a ```<div id="root"></div>``` element inside ```index.html``` file **(root directory of your project)**.
+
+- The ```createRoot``` function is located in the ```main.jsx``` file in the ```src``` folder, and is built-in function that is used to create a **root node** for a react application.
+
+![React HTML Rendering](image.png)
+
+- The ```createRoot()``` function takes one argument, an HTML element.
+
+- The purpose of the function is to define the HTML element where a React component should be displayed.
+
+- The ```render``` method defines what to render in the HTML container.
+-------------------------------------------
+**The Root Node**
+
+- The root node is the HTML element where you want to display the result.
+- It is like a container for content, managed by React.
+- Root element not necessarily needs to be ```<div>``` element niether necessarily it needs to have ```id = "root"```.
+- Root element can be any HTML element.
