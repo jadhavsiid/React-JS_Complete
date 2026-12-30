@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client'
-import App from './App.jsx'
+// import App from './App.jsx'
 
 // const myelement = (
 //   <table border={2}>
@@ -21,8 +21,22 @@ import App from './App.jsx'
 //   </table>
 // )
 
-createRoot(document.getElementById('root')).render(
-    // myelement
-    <App/>
+// const myelement = <h1>JSX is better than JS</h1>
+// const myelement = <h1>JSX is {5*2} times beter than JS.</h1>
 
+// const myelement = (
+//   <ul>
+//     <li>Milk</li>
+//     <li>Eggs</li>
+//     <li>Cheese</li>
+//   </ul>
+// )
+    const myelement = (
+    <div>
+       <p>I am a paragraph.</p>
+       <p>I am a paragraph too.</p>
+   </div>
+);
+createRoot(document.getElementById('root')).render(
+    myelement
 )
